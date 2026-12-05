@@ -1,0 +1,36 @@
+{
+  "users": [
+    {
+      "name": "donjeta",
+      "surname": "zogaj",
+      "age": 26,
+      "username": "Donje",
+      "password": "123456",
+      "email": "donjeta@gmail.com"
+    },
+    {
+      "name": "Dua",
+      "surname": "Spahiu",
+      "age": 19,
+      "username": "Dua",
+      "password": "123456",
+      "email": "dua@gmail.com"
+    },
+    {
+      "name": "suela",
+      "surname": "Hasani",
+      "age": 19,
+      "username": "Suela",
+      "password": "123456",
+      "email": "Suela@gmail.com"
+    },
+    {
+      "name": "Unik",
+      "surname": "Kadriu",
+      "age": 14,
+      "username": "Uniku",
+      "password": "123456",
+      "email": "Unik@gmail.com"
+    }
+  ]
+}
